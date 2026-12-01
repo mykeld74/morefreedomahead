@@ -13,7 +13,8 @@
 		form?: FormResult;
 	} = $props();
 
-	const store = $derived(useQuery<PageDoc | null>(data));
+	// Snapshot: page data is a Svelte proxy, which can't be postMessage'd to the Studio.
+	const store = $derived(useQuery<PageDoc | null>($state.snapshot(data) as typeof data));
 	const page = $derived($store.data);
 	const startsWithHero = $derived(page?.sections?.[0]?._type === 'hero');
 </script>

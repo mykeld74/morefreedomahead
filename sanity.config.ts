@@ -8,7 +8,8 @@ import { resolve } from './src/lib/sanity/presentation';
 
 // Runs in both the browser (embedded Studio) and Node (Sanity CLI), so avoid bare `process`.
 // A project ID is public, not a secret, so a default here is fine.
-const nodeEnv = typeof process !== 'undefined' ? process.env : {};
+const nodeEnv: Record<string, string | undefined> =
+	typeof process !== 'undefined' ? process.env : {};
 const projectId = nodeEnv.PUBLIC_SANITY_PROJECT_ID || 'opdzk1nw';
 const dataset = nodeEnv.PUBLIC_SANITY_DATASET || 'production';
 

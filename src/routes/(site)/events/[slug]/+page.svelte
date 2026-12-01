@@ -9,7 +9,8 @@
 
 	let { data, form } = $props();
 
-	const store = $derived(useQuery<EventDoc | null>(data));
+	// Snapshot: page data is a Svelte proxy, which can't be postMessage'd to the Studio.
+	const store = $derived(useQuery<EventDoc | null>($state.snapshot(data) as typeof data));
 	const event = $derived($store.data);
 	const mode = $derived(stegaClean(event?.registrationMode) ?? 'stripe');
 	let submitting = $state(false);

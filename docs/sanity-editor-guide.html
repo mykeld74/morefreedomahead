@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>More Freedom Ahead — How to Edit Your Website</title>
+		<style>
+			@page {
+				size: letter;
+				margin: 0.75in 0.85in;
+			}
+
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				color: #000000;
+				background: #ffffff;
+				font-family: 'Libre Franklin', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+				font-size: 11pt;
+				line-height: 1.55;
+			}
+
+			h1,
+			h2,
+			h3 {
+				font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+				line-height: 1.25;
+				color: #000000;
+				page-break-after: avoid;
+			}
+
+			h1 {
+				font-size: 22pt;
+				margin: 0 0 0.35em;
+				color: #85141c;
+			}
+
+			h2 {
+				font-size: 14pt;
+				margin: 1.6em 0 0.45em;
+				padding-bottom: 0.2em;
+				border-bottom: 1px solid #cad5d7;
+				color: #85141c;
+			}
+
+			h3 {
+				font-size: 11.5pt;
+				margin: 1.1em 0 0.35em;
+			}
+
+			p {
+				margin: 0 0 0.75em;
+			}
+
+			ul,
+			ol {
+				margin: 0 0 0.9em;
+				padding-left: 1.25em;
+			}
+
+			li {
+				margin: 0.28em 0;
+			}
+
+			strong {
+				font-weight: 700;
+			}
+
+			.cover {
+				padding: 2.5em 0 1.5em;
+				border-bottom: 3px solid #85141c;
+				margin-bottom: 1.5em;
+			}
+
+			.cover p {
+				max-width: 38em;
+				color: #6d7c60;
+				font-size: 11.5pt;
+			}
+
+			.eyebrow {
+				margin: 0 0 0.6em;
+				font-size: 9.5pt;
+				letter-spacing: 0.08em;
+				text-transform: uppercase;
+				color: #c48143;
+				font-weight: 600;
+			}
+
+			.note {
+				background: #f1eee6;
+				border-left: 4px solid #d3a041;
+				padding: 0.75em 1em;
+				margin: 1em 0 1.2em;
+			}
+
+			.note p {
+				margin: 0;
+			}
+
+			.steps {
+				counter-reset: step;
+				list-style: none;
+				padding-left: 0;
+			}
+
+			.steps li {
+				position: relative;
+				padding-left: 2.2em;
+				margin: 0.65em 0;
+			}
+
+			.steps li::before {
+				counter-increment: step;
+				content: counter(step);
+				position: absolute;
+				left: 0;
+				top: 0;
+				width: 1.55em;
+				height: 1.55em;
+				border-radius: 999px;
+				background: #85141c;
+				color: #ffffff;
+				font-size: 0.85em;
+				font-weight: 700;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				line-height: 1.55em;
+				text-align: center;
+			}
+
+			table {
+				width: 100%;
+				border-collapse: collapse;
+				margin: 0.6em 0 1.1em;
+				font-size: 10pt;
+			}
+
+			th,
+			td {
+				border: 1px solid #cad5d7;
+				padding: 0.55em 0.65em;
+				text-align: left;
+				vertical-align: top;
+			}
+
+			th {
+				background: #f1eee6;
+				font-weight: 700;
+			}
+
+			.section-list td:first-child {
+				font-weight: 600;
+				white-space: nowrap;
+				width: 32%;
+			}
+
+			.tip {
+				color: #6d7c60;
+				font-size: 10pt;
+			}
+
+			.footer {
+				margin-top: 2.5em;
+				padding-top: 1em;
+				border-top: 1px solid #cad5d7;
+				font-size: 9.5pt;
+				color: #6d7c60;
+			}
+
+			.keep-together {
+				page-break-inside: avoid;
+			}
+		</style>
+	</head>
+	<body>
+		<header class="cover">
+			<p class="eyebrow">Editor guide</p>
+			<h1>How to update the More Freedom Ahead website</h1>
+			<p>
+				This site is edited in <strong>Sanity</strong> — a simple online tool (sometimes called the
+				Studio). You do not need to write code. You change words, photos, and events here, and the
+				live website updates after you publish.
+			</p>
+		</header>
+
+		<section>
+			<h2>1. How to open the Studio</h2>
+			<ol class="steps">
+				<li>
+					Go to your website and add <strong>/studio</strong> to the end of the address (for example:
+					<code>yoursite.com/studio</code>).
+				</li>
+				<li>Sign in with the account you were given.</li>
+				<li>
+					On the left you will see the main menu: <strong>Home page</strong>,
+					<strong>Pages</strong>, <strong>Events</strong>, and <strong>Site settings</strong>.
+				</li>
+			</ol>
+			<div class="note">
+				<p>
+					<strong>Tip:</strong> Only people with permission can open the Studio. If you cannot sign
+					in, ask the site owner to invite you.
+				</p>
+			</div>
+		</section>
+
+		<section>
+			<h2>2. The most important button: Publish</h2>
+			<p>
+				When you change something, Sanity saves a <strong>draft</strong>. Visitors do not see drafts
+				until you publish.
+			</p>
+			<ul>
+				<li>Look for the green <strong>Publish</strong> button (usually top right).</li>
+				<li>Click it when you are happy with your changes.</li>
+				<li>If you made a mistake, you can keep editing and publish again.</li>
+			</ul>
+			<div class="note">
+				<p>
+					<strong>Remember:</strong> Editing alone is not enough. Always click
+					<strong>Publish</strong> so the website shows your updates.
+				</p>
+			</div>
+		</section>
+
+		<section>
+			<h2>3. What you can edit</h2>
+			<table class="keep-together">
+				<thead>
+					<tr>
+						<th>Menu item</th>
+						<th>What it controls</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Home page</td>
+						<td>The first page people see when they visit the site.</td>
+					</tr>
+					<tr>
+						<td>Pages</td>
+						<td>
+							Other pages like About, Contact, Speaking, Donate — anything that is not the home
+							page.
+						</td>
+					</tr>
+					<tr>
+						<td>Events</td>
+						<td>Retreats and gatherings: dates, location, description, tickets, and sign-up.</td>
+					</tr>
+					<tr>
+						<td>Site settings</td>
+						<td>
+							Site-wide pieces: the top menu links, footer tagline, where form emails are sent, and
+							the default image when someone shares a page on social media.
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</section>
+
+		<section>
+			<h2>4. Editing a page (including the home page)</h2>
+			<ol class="steps">
+				<li>Open <strong>Home page</strong> or <strong>Pages</strong>, then click the page you want.</li>
+				<li>
+					Update the <strong>title</strong> if needed. The <strong>Web address</strong> (slug) is the
+					part after your site name — for example <code>about</code> becomes
+					<code>/about</code>. The home page uses <code>home</code>.
+				</li>
+				<li>
+					Scroll to <strong>Page sections</strong>. A page is built from stacked blocks (a banner, some
+					text, a photo gallery, a form, and so on).
+				</li>
+				<li>
+					Click a section to edit it. Use the handles or menu on each section to
+					<strong>reorder</strong>, <strong>duplicate</strong>, or <strong>delete</strong> it.
+				</li>
+				<li>
+					To add something new, click the <strong>+</strong> button and choose a section type from the
+					list (you can browse as a grid of pictures or as a simple list).
+				</li>
+				<li>Click <strong>Publish</strong>.</li>
+			</ol>
+		</section>
+
+		<section>
+			<h2>5. Section types you can add</h2>
+			<p>These are the building blocks available on this site:</p>
+			<table class="section-list keep-together">
+				<thead>
+					<tr>
+						<th>Section name</th>
+						<th>Best for</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Big banner (hero)</td>
+						<td>A large opening area with a headline, short text, button, and background video or image.</td>
+					</tr>
+					<tr>
+						<td>Text</td>
+						<td>Headings and paragraphs. You can pick different looks (plain, soft tint, dark band, etc.).</td>
+					</tr>
+					<tr>
+						<td>Text with highlight card</td>
+						<td>Main text next to a colored callout card with its own button.</td>
+					</tr>
+					<tr>
+						<td>Columns of short points</td>
+						<td>Three (or more) short points side by side.</td>
+					</tr>
+					<tr>
+						<td>Image cards</td>
+						<td>A row of cards or photo tiles with titles, text, and optional links.</td>
+					</tr>
+					<tr>
+						<td>Image with text</td>
+						<td>A photo beside a heading, text, and optional button.</td>
+					</tr>
+					<tr>
+						<td>Photo gallery</td>
+						<td>A collection of photos.</td>
+					</tr>
+					<tr>
+						<td>Testimonials</td>
+						<td>Quotes from people who have attended retreats or received ministry.</td>
+					</tr>
+					<tr>
+						<td>Big quote</td>
+						<td>One large featured quote.</td>
+					</tr>
+					<tr>
+						<td>FAQ</td>
+						<td>Questions and answers.</td>
+					</tr>
+					<tr>
+						<td>Upcoming events</td>
+						<td>Automatically shows events you have published (you set how many to show).</td>
+					</tr>
+					<tr>
+						<td>Button / call to action</td>
+						<td>A simple prompt with a button that links somewhere.</td>
+					</tr>
+					<tr>
+						<td>Form</td>
+						<td>Contact, speaking request, or email list sign-up.</td>
+					</tr>
+					<tr>
+						<td>Donate</td>
+						<td>A donation section with a button.</td>
+					</tr>
+					<tr>
+						<td>Video</td>
+						<td>Paste a YouTube or Vimeo link.</td>
+					</tr>
+				</tbody>
+			</table>
+		</section>
+
+		<section>
+			<h2>6. Working with text and images</h2>
+			<h3>Rich text</h3>
+			<p>
+				Many fields let you write like a simple word processor. You can make text
+				<strong>bold</strong> or <em>italic</em>, add headings, lists, quotes, and links.
+			</p>
+			<p class="tip">
+				For links on this site, use a path like <code>/about</code> or <code>/events</code>. For other
+				websites, paste the full address starting with <code>https://</code>.
+			</p>
+
+			<h3>Images</h3>
+			<ul>
+				<li>Click an image field, then upload a new file or pick one you already uploaded.</li>
+				<li>
+					When asked for a <strong>description of the image</strong> (sometimes called “alt text”),
+					write a short plain sentence of what the photo shows. This helps with accessibility and
+					search.
+				</li>
+				<li>
+					If you see a hotspot / crop tool, drag it so the important part of the photo stays in view
+					on phones and large screens.
+				</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>7. Adding or updating an event</h2>
+			<ol class="steps">
+				<li>Open <strong>Events</strong> in the left menu.</li>
+				<li>Click an existing event, or create a new one.</li>
+				<li>
+					Fill in the <strong>Details</strong> tab: title, web address, start (and end) time, location,
+					image, short summary, and full description.
+				</li>
+				<li>
+					Open the <strong>Registration</strong> tab and choose how people sign up:
+					<ul>
+						<li><strong>Pay/register on this site (Stripe)</strong> — add ticket options and prices (use 0 for free).</li>
+						<li><strong>Link to another site</strong> — paste the registration URL.</li>
+						<li><strong>No registration</strong> — information only.</li>
+					</ul>
+				</li>
+				<li>
+					Turn on <strong>Registration is closed / sold out</strong> when you no longer want new
+					sign-ups.
+				</li>
+				<li>Publish the event.</li>
+			</ol>
+			<div class="note">
+				<p>
+					<strong>Tip:</strong> The “Upcoming events” section on a page pulls from published events
+					automatically. You do not need to copy event details onto every page.
+				</p>
+			</div>
+		</section>
+
+		<section>
+			<h2>8. Site settings (menu, footer, forms)</h2>
+			<p>Open <strong>Site settings</strong> to change things that appear across the whole site:</p>
+			<ul>
+				<li><strong>Site name</strong> and default description for search engines</li>
+				<li><strong>Menu links</strong> — the order and labels in the top navigation</li>
+				<li><strong>Footer tagline</strong> — the short line above the copyright</li>
+				<li>
+					<strong>Where form messages are sent</strong> — the email address that receives contact,
+					speaking, and newsletter submissions
+				</li>
+				<li><strong>Default social sharing image</strong> — used when a page has no image of its own</li>
+			</ul>
+			<p>Publish after you change settings, just like a page.</p>
+		</section>
+
+		<section>
+			<h2>9. Search &amp; sharing (optional but helpful)</h2>
+			<p>
+				Near the bottom of a page or event you may see a collapsed section called
+				<strong>Search &amp; sharing</strong>. You can leave it blank, or fill it in to improve how the
+				page looks in Google and when shared on social media:
+			</p>
+			<ul>
+				<li><strong>Page title in search results</strong> — keep it under about 70 characters</li>
+				<li><strong>Description</strong> — a short summary under about 160 characters</li>
+				<li><strong>Image when shared</strong> — a clear photo that represents the page</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>10. Quick checklist before you leave</h2>
+			<ul>
+				<li>Did you click <strong>Publish</strong>?</li>
+				<li>Did you check the live page on your phone as well as on a computer?</li>
+				<li>Do images have a short description?</li>
+				<li>Do buttons and menu links go where you expect?</li>
+				<li>For events: are the date, location, and registration options correct?</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Need help?</h2>
+			<p>
+				If something looks wrong after publishing, wait a minute and refresh the page. If it still
+				looks wrong, note which page you edited and what you changed, then contact the person who
+				manages the website for you.
+			</p>
+		</section>
+
+		<footer class="footer">
+			<p>More Freedom Ahead — Sanity editor guide. Keep this handy whenever you update the site.</p>
+		</footer>
+	</body>
+</html>

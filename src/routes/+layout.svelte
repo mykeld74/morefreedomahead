@@ -5,9 +5,7 @@
 	import type { LayoutProps } from './$types';
 
 	let { children, data }: LayoutProps = $props();
-
-	// svelte-ignore state_referenced_locally
-	const { previewEnabled } = data;
+	const previewEnabled = $derived(data.previewEnabled);
 </script>
 
 <svelte:head>

@@ -41,6 +41,8 @@ const fixWorkerCreateRequire = (): Plugin => ({
 export default defineConfig({
 	plugins: [prefixNodeBuiltins(), fixWorkerCreateRequire(), sveltekit()],
 	// Resolve packages like get-it to their fetch-based builds in Workers, not the Node/stream ones.
+	// The embedded Studio imports sanity.config.ts from the project root in dev.
+	server: { fs: { allow: ['sanity.config.ts'] } },
 	ssr: { resolve: { conditions: ['workerd', 'worker'] } },
 	test: {
 		expect: { requireAssertions: true },

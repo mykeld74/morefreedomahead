@@ -5,11 +5,18 @@
 
 	let { data } = $props();
 
+	// Snapshots: page data is a Svelte proxy, which can't be postMessage'd to the Studio.
 	const upcomingStore = $derived(
-		useQuery<EventSummary[]>({ query: data.upcomingQuery, options: data.upcomingOptions })
+		useQuery<EventSummary[]>({
+			query: data.upcomingQuery,
+			options: $state.snapshot(data.upcomingOptions) as typeof data.upcomingOptions
+		})
 	);
 	const pastStore = $derived(
-		useQuery<EventSummary[]>({ query: data.pastQuery, options: data.pastOptions })
+		useQuery<EventSummary[]>({
+			query: data.pastQuery,
+			options: $state.snapshot(data.pastOptions) as typeof data.pastOptions
+		})
 	);
 	const upcoming = $derived($upcomingStore.data ?? []);
 	const past = $derived($pastStore.data ?? []);
